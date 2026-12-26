@@ -2,9 +2,7 @@
 
 This dark theme pairs the Monokai palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Patch Bay, Night Shift, Jellyfish, Mainframe](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Patch Bay, Night Shift, Jellyfish, Mainframe](screenshots/gallery.webp)
 
 ## Install
 
